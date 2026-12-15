@@ -38,6 +38,13 @@ I'm passionate about transforming raw data into meaningful insights and developi
 > "Data is the new oil, but insights are the real power."
 
 ---
+<div align="center">
+
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ## ⚡ My Technology Stack
 
@@ -140,17 +147,7 @@ Investigating agricultural production and exploring data-driven opportunities to
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=salman-developer25&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## 🐍 My Contribution Journey
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/salman-developer25/salman-developer25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=salman-khan-w&theme=tokyonight&hide_border=true"/>
 
 </div>
 
